@@ -35,4 +35,7 @@ plt.grid(True, linestyle='--', alpha=0.7)
 plt.legend(title='Stance')
 plt.tight_layout()
 
+
+plt.savefig("sentiment.png", dpi=300, bbox_inches="tight")
+
 plt.show()
